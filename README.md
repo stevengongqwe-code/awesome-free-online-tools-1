@@ -85,6 +85,8 @@ Sites offering many tools in one place.
 - [JSONLint](https://jsonlint.com) - Classic JSON validator.
 - [Regexr](https://regexr.com) - Advanced regex playground with explanations.
 
+- [Zetrenoid](https://zetrenoid.com/) - Free browser tools for CSV, Excel, Parquet, SQLite and JSONL files.
+
 ### Design
 - [Toolfrnd CSS Gradient Generator](https://toolfrnd.com/tools/css-gradient) - Linear, radial, conic gradients with live preview.
 - [UI Gradients](https://uigradients.com) - Curated gradient palette library.
