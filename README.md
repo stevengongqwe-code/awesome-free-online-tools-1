@@ -84,7 +84,6 @@ Sites offering many tools in one place.
 - [Toolfrnd Regex Tester](https://toolfrnd.com/tools/regex-tester) - Live JavaScript regex with capture groups.
 - [JSONLint](https://jsonlint.com) - Classic JSON validator.
 - [Regexr](https://regexr.com) - Advanced regex playground with explanations.
-
 - [Zetrenoid](https://zetrenoid.com/) - Free browser tools for CSV, Excel, Parquet, SQLite and JSONL files.
 
 ### Design
